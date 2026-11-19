@@ -156,8 +156,8 @@ const PRODUCTS = [
     description: "OpenARM-WW-A1 is a fixed-base dual-arm robot designed for embodied intelligence research, dexterous manipulation teaching and industrial-grade validation. Each arm carries 7 rotational joints plus an independent two-finger gripper motor, giving 14 joints and 2 grippers across the platform, with a 10 kg payload, a 1596 mm span and 0.05 mm repeatability. The open OpenARM-WW-A1 SDK delivers low-level motor communication and high-level joint control together with kinematics/dynamics, bounded QP inverse kinematics, moveJ/moveL Cartesian motion, JSONL trajectory record & replay, gravity/friction compensation, impedance control, and keyboard or Quest VR teleoperation. A complete dual-arm URDF with STL meshes, RViz/Gazebo launch files and an offline 14-DOF model regression test make the platform ready for Sim2Real work out of the box. The Standard version connects to your own PC or single-board computer through the included USB-to-FDCAN board, so the SDK runs on your existing Ubuntu workstation.",
     images: [
       "image/openarm-wwa1-hero.png",
-      "image/openarm-hta1-dof.png",
-      "image/openarm-hta1-case.jpg",
+      "image/openarm-wwa1-dof.png",
+      "image/openarm-wwa1-case.jpg",
     ],
     specs: [
       { label: "Product Type", value: "Fixed-base dual-arm robot (Standard version — no onboard computer)" },
@@ -191,7 +191,7 @@ const PRODUCTS = [
     featured: true,
   },
   {
-    id: "wwnt-openarm-hta1-pro",
+    id: "wwnt-openarm-wwa1-pro",
     name: "OpenARM-WW-A1-Pro Dual-Arm Robot",
     category: "robot-arm",
     brand: "WWNT",
@@ -204,8 +204,8 @@ const PRODUCTS = [
     description: "OpenARM-WW-A1-Pro is the turnkey version of the fixed-base dual-arm platform — identical mechanical structure, joint modules and motion parameters as OpenARM-WW-A1, with onboard computing, vision and a preinstalled SDK so the robot runs without an external workstation. An NVIDIA Orin NX 16GB developer kit (ARM64, Ubuntu 20.04.6 LTS, ~119 GB NVMe) runs the OpenARM-WW-A1 SDK and Conda environment out of the factory; an Intel RealSense D435i provides the torso view while two D405i short-range cameras on wrist mounts deliver close-up manipulation feedback for grasping, assembly and vision-guided research. Connect over SSH or plug in a monitor, keyboard and mouse with the included HDMI cable and wireless network card, and start from the same open SDK — bounded QP IK, moveJ/moveL, trajectory record & replay, impedance control and Quest VR teleoperation.",
     images: [
       "image/openarm-wwa1-hero.png",
-      "image/openarm-hta1-case.jpg",
-      "image/openarm-hta1-dof.png",
+      "image/openarm-wwa1-case.jpg",
+      "image/openarm-wwa1-dof.png",
     ],
     specs: [
       { label: "Product Type", value: "Fixed-base dual-arm robot (Pro version — onboard computer and cameras integrated)" },
