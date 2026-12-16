@@ -4476,6 +4476,32 @@ body:hover #cursor-glow {
   }
 }
 
+/* Keep the expanded desktop navigation usable on mid-size screens */
+@media (max-width: 1100px) {
+  .brand-slogan {
+    display: none;
+  }
+
+  .main-nav {
+    gap: 0.15rem;
+  }
+
+  .nav-link {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .main-nav {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: flex;
+  }
+}
+
 /* =========================
    External link styles
 ========================= */

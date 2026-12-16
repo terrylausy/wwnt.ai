@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meet WorldwideDuck — a fully open-source 15-DOF bipedal robot by WWNT Robotics. RK3566 compute, reinforcement learning, machine vision, fully assembled and ready to run. $699 Ex-Works."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://wwnt.ai/worldwide-duck.html" />
+    <title>WorldwideDuck — Fully Open-Source Bipedal Robot | WWNT Robotics</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="WorldwideDuck — Fully Open-Source Bipedal Robot" />
+    <meta property="og:description" content="15-DOF, RK3566, PPO + MuJoCo, fully assembled and ready to run. $699 Ex-Works." />
+    <meta property="og:url" content="https://wwnt.ai/worldwide-duck.html" />
+    <meta property="og:image" content="https://wwnt.ai/image/worldwide-duck/hero.webp" />
+    <meta property="og:site_name" content="WWNT Robotics" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WorldwideDuck — Fully Open-Source Bipedal Robot" />
+    <meta name="twitter:description" content="15-DOF, RK3566, PPO + MuJoCo, fully assembled and ready to run. $699 Ex-Works." />
+    <meta name="twitter:image" content="https://wwnt.ai/image/worldwide-duck/hero.webp" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=20261217" />
+    <link rel="stylesheet" href="css/mobile.css?v=20261217" />
+    <link rel="stylesheet" href="css/worldwide-duck.css?v=20261217" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "WorldwideDuck",
+        "image": [
+          "https://wwnt.ai/image/worldwide-duck/hero.webp",
+          "https://wwnt.ai/image/worldwide-duck/assembled.jpg",
+          "https://wwnt.ai/image/worldwide-duck/color-lineup.webp"
+        ],
+        "description": "A fully open-source 15-DOF bipedal robot duck with RK3566 compute, reinforcement learning, machine vision and multimodal perception. Fully assembled and ready to run.",
+        "sku": "WWNT-WORLDWIDE-DUCK",
+        "brand": { "@type": "Brand", "name": "WWNT Robotics" },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "699",
+          "availability": "https://schema.org/PreOrder",
+          "url": "https://wwnt.ai/worldwide-duck.html",
+          "itemCondition": "https://schema.org/NewCondition"
+        }
+      }
+    </script>
+  </head>
+  <body data-page="worldwide-duck">
+    <div id="site-header"></div>
+
+    <main>
+      <!-- ===================== Hero ===================== -->
+      <section class="wd-hero">
+        <div class="container wd-hero-grid">
+          <div class="wd-hero-copy">
+            <span class="eyebrow">WWNT Robotics · Fully Open-Source Bipedal Robot</span>
+            <h1>Worldwide<span>Duck</span></h1>
+            <p class="wd-hero-lead">
+              Self-developed hardware. Full-stack open source. Reinforcement learning.
+              Ready out of the box.
+            </p>
+            <p class="wd-hero-desc">
+              An open-source bipedal robot duck built on a 15-DOF body, RK3566 main controller
+              and coreless magnetic-encoder bus servos — fusing dynamic balancing, machine vision
+              and multimodal perception with a fully open PPO + MuJoCo training stack.
+            </p>
+            <div class="wd-badge-row">
+              <span>15 DOF</span>
+              <span>RK3566 + AT32</span>
+              <span>PPO + MuJoCo</span>
+              <span>Fully Open Source</span>
+            </div>
+            <div class="wd-price-card">
+              <div>
+                <span class="wd-price-label">Ex-Works Price</span>
+                <strong>$699<small>USD</small></strong>
+              </div>
+              <span class="wd-price-tag">Fully Assembled</span>
+            </div>
+            <div class="wd-hero-actions">
+              <a href="inquiry.html?product=WorldwideDuck" class="btn btn-primary btn-lg">Pre-Order Now</a>
+              <a href="#motions" class="btn btn-outline btn-lg">Watch It Move</a>
+            </div>
+            <p class="wd-hero-note">Complete robot · Basic motions pre-loaded · Four colors available</p>
+          </div>
+          <div class="wd-hero-visual">
+            <img src="image/worldwide-duck/hero.webp" alt="WorldwideDuck open-source bipedal robot ducks in a robotics lab" fetchpriority="high" />
+            <div class="wd-floating-spec">
+              <strong>15</strong>
+              <span>Degrees of Freedom</span>
+            </div>
+            <div class="wd-floating-spec wd-floating-spec-alt">
+              <strong>815 g</strong>
+              <span>Ready-to-Run Robot</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Overview ===================== -->
+      <section class="wd-section" id="overview">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Overview</span>
+            <h2>A fully open-source embodied AI platform</h2>
+            <p>
+              WorldwideDuck brings together self-developed hardware and software for dynamic balance
+              control, reinforcement learning, machine vision and multimodal perception — in one
+              compact, research-ready bipedal platform.
+            </p>
+          </div>
+          <div class="wd-stats">
+            <div class="wd-stat"><strong>15 DOF</strong><span>Articulated Body</span></div>
+            <div class="wd-stat"><strong>RK3566</strong><span>Quad-Core Main Controller</span></div>
+            <div class="wd-stat"><strong>8 MP</strong><span>HD Machine Vision</span></div>
+            <div class="wd-stat"><strong>1 TOPS</strong><span>Onboard NPU</span></div>
+          </div>
+          <div class="wd-overview-panel glass-panel">
+            <div class="wd-overview-copy">
+              <h3>Built for the full Sim2Real loop</h3>
+              <p>
+                The 15-DOF body carries an 8MP camera, a ToF ranging sensor and a self-developed
+                RK3566 main controller. Core joints use high-performance coreless magnetic-encoder
+                smart bus servos, with dual-IMU attitude feedback and an AT32 co-processor for
+                stable, agile bipedal motion.
+              </p>
+              <ul class="wd-check-list">
+                <li>Train policies in PPO + MuJoCo</li>
+                <li>Deploy directly to the real robot</li>
+                <li>Debug through the web-based host tool</li>
+                <li>Extend hardware with open schematics</li>
+              </ul>
+            </div>
+            <img src="image/worldwide-duck/assembled.jpg" alt="WorldwideDuck fully assembled and ready to run" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Simulator ===================== -->
+      <section class="wd-section wd-section-soft" id="simulator">
+        <div class="container wd-split">
+          <div class="wd-split-copy">
+            <span class="eyebrow">WorldwideDuck Simulator</span>
+            <h2>Try the policy before you touch the hardware</h2>
+            <p>
+              Run the very same policies that drive the real robot directly in your browser —
+              no hardware needed to experience walking, balancing and motion control.
+            </p>
+            <a href="opensource.html" class="text-link">Explore the open-source stack →</a>
+          </div>
+          <div class="wd-video-frame">
+            <video controls playsinline preload="none" poster="image/worldwide-duck/hero.webp">
+              <source src="image/worldwide-duck/simulation.mp4" type="video/mp4" />
+              Your browser does not support video playback.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Hardware ===================== -->
+      <section class="wd-section" id="hardware">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Hardware</span>
+            <h2>Core hardware, self-developed</h2>
+            <p>From the main controller to the joints, from control to structural design — a hardware foundation built for bipedal motion and open development.</p>
+          </div>
+          <div class="wd-grid wd-grid-4">
+            <article class="wd-card wd-reveal">
+              <div class="wd-card-media"><img src="image/worldwide-duck/rk3566-core-board.png" alt="RK3566 main board" loading="lazy" /></div>
+              <div class="wd-card-body"><span class="wd-card-num">01</span><h3>RK3566 Main Board</h3><p>High performance, low power and strong expandability for vision and reinforcement-learning workloads.</p></div>
+            </article>
+            <article class="wd-card wd-reveal">
+              <div class="wd-card-media"><img src="image/worldwide-duck/bus-servos.png" alt="Magnetic-encoder bus servos" loading="lazy" /></div>
+              <div class="wd-card-body"><span class="wd-card-num">02</span><h3>Magnetic-Encoder Bus Servos</h3><p>High precision, low loss and stable closed-loop joint control for agile bipedal motion.</p></div>
+            </article>
+            <article class="wd-card wd-reveal">
+              <div class="wd-card-media"><img src="image/worldwide-duck/metal-frame.png" alt="Dual-axis metal frame" loading="lazy" /></div>
+              <div class="wd-card-body"><span class="wd-card-num">03</span><h3>Dual-Axis Metal Frame</h3><p>High strength, durability and precision — engineered to keep the robot stable through repeated motion.</p></div>
+            </article>
+            <article class="wd-card wd-reveal">
+              <div class="wd-card-media"><img src="image/worldwide-duck/at32-coprocessor.png" alt="AT32 co-processor" loading="lazy" /></div>
+              <div class="wd-card-body"><span class="wd-card-num">04</span><h3>AT32 Co-processor</h3><p>Real-time response, precise control and stable operation for low-level motor and sensor coordination.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Design ===================== -->
+      <section class="wd-section wd-section-dark" id="design">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Design</span>
+            <h2>Original design, focused on detail</h2>
+            <p>Every detail — from mechanical structure to internal layout — is independently designed and optimized for bipedal motion.</p>
+          </div>
+          <div class="wd-grid wd-grid-4">
+            <article class="wd-design-card wd-reveal"><img src="image/worldwide-duck/original-exterior.png" alt="WorldwideDuck original exterior design" loading="lazy" /><h3>Original Exterior</h3></article>
+            <article class="wd-design-card wd-reveal"><img src="image/worldwide-duck/servo-horns.png" alt="Metal servo horns" loading="lazy" /><h3>Metal Servo Horns</h3></article>
+            <article class="wd-design-card wd-reveal"><img src="image/worldwide-duck/battery-housing.png" alt="Battery housing design" loading="lazy" /><h3>Battery Housing</h3></article>
+            <article class="wd-design-card wd-reveal"><img src="image/worldwide-duck/silicone-pads.png" alt="Silicone foot pads" loading="lazy" /><h3>Silicone Foot Pads</h3></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Assembled ===================== -->
+      <section class="wd-section" id="assembled">
+        <div class="container wd-split wd-split-reverse">
+          <div class="wd-assembled-visual">
+            <img src="image/worldwide-duck/assembled.jpg" alt="WorldwideDuck assembled robot" loading="lazy" />
+            <span class="wd-assembled-stamp">Ready to Run</span>
+          </div>
+          <div class="wd-split-copy">
+            <span class="eyebrow">Assembled</span>
+            <h2>No building required</h2>
+            <p>
+              We do not sell a parts kit — we deliver a complete, ready-to-run robot. Out of the box,
+              your WorldwideDuck is already built and moving, leaving you more time for algorithms
+              and ideas.
+            </p>
+            <ul class="wd-check-list">
+              <li>Fully assembled and factory tested</li>
+              <li>Basic motions pre-loaded</li>
+              <li>Open-source runtime and training projects included</li>
+              <li>Web, mobile and PC control ready</li>
+            </ul>
+            <a href="#specs" class="btn btn-ghost">View Full Specifications</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Motions ===================== -->
+      <section class="wd-section wd-section-soft" id="motions">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Motions</span>
+            <h2>Moving right out of the box</h2>
+            <p>Basic motions come pre-loaded; leave the rest to your training.</p>
+          </div>
+          <div class="wd-grid wd-grid-3">
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/walking.mp4" type="video/mp4" /></video><h3>Walking</h3></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/sit-stand.mp4" type="video/mp4" /></video><h3>Sit &amp; Stand</h3></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/self-balancing.mp4" type="video/mp4" /></video><h3>Self-Balancing</h3></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/fall-recovery.mp4" type="video/mp4" /></video><h3>Fall Recovery</h3></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/ball-kicking.mp4" type="video/mp4" /></video><h3>Ball Kicking</h3></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/object-grasping.mp4" type="video/mp4" /></video><h3>Object Grasping</h3></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Perception ===================== -->
+      <section class="wd-section" id="perception">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Perception</span>
+            <h2>It sees, avoids obstacles and responds</h2>
+            <p>The camera and ToF distance sensor open up more possibilities for vision, environment perception and interaction.</p>
+          </div>
+          <div class="wd-grid wd-grid-3">
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/camera.mp4" type="video/mp4" /></video><h3>Camera Perception</h3><p>A hardware foundation for vision applications.</p></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/ranging.mp4" type="video/mp4" /></video><h3>Ranging &amp; Avoidance</h3><p>ToF sensing for environment awareness and obstacle response.</p></article>
+            <article class="wd-video-card wd-reveal"><video controls playsinline muted loop preload="none" poster="image/worldwide-duck/hero.webp"><source src="image/worldwide-duck/speaker.mp4" type="video/mp4" /></video><h3>Speaker</h3><p>Voice prompts and interaction feedback.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Software ===================== -->
+      <section class="wd-section wd-section-soft" id="software">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Software</span>
+            <h2>Full-stack software, collaborative development</h2>
+            <p>One software stack covering the entire RL workflow — from simulation training to policy deployment and real-robot execution.</p>
+          </div>
+          <div class="wd-flow">
+            <div><span>01</span><strong>Train</strong></div><i>→</i>
+            <div><span>02</span><strong>Model</strong></div><i>→</i>
+            <div><span>03</span><strong>Simulate</strong></div><i>→</i>
+            <div><span>04</span><strong>Deploy</strong></div>
+          </div>
+          <div class="wd-grid wd-grid-2 wd-software-grid">
+            <article class="wd-software-card wd-reveal">
+              <div>
+                <span class="wd-card-num">01</span>
+                <h3>Web-Based Host Debugger</h3>
+                <p>No-install direct connection, visualized state monitoring and one-stop debugging — motion control, motion programming and robot status in one place.</p>
+              </div>
+              <img src="image/worldwide-duck/runtime-source.png" alt="WorldwideDuck runtime and debugging software" loading="lazy" />
+            </article>
+            <article class="wd-software-card wd-reveal">
+              <div>
+                <span class="wd-card-num">02</span>
+                <h3>WorldwideRL Training Tool</h3>
+                <p>Covers motion control, algorithm training and real-robot deployment, working alongside the mobile app and PC host software.</p>
+              </div>
+              <img src="image/worldwide-duck/rk3566-core-board.png" alt="WorldwideRL runs on RK3566 compute" loading="lazy" />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Open Source ===================== -->
+      <section class="wd-section wd-section-dark" id="open-source">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Open Source</span>
+            <h2>Not partially open — fully open source</h2>
+            <p>We open not only how to use it, but how to build it — connecting design, runtime and training resources.</p>
+          </div>
+          <div class="wd-grid wd-grid-4">
+            <article class="wd-open-card wd-reveal"><span>01</span><h3>Open PCB Schematics</h3><p>Understand the power architecture and interface definitions for peripheral expansion and hardware customization.</p></article>
+            <article class="wd-open-card wd-reveal"><span>02</span><h3>Open Hardware Structure</h3><p>Mechanical structure, shell and hardware design files — the internal structure, made visible.</p></article>
+            <article class="wd-open-card wd-reveal"><span>03</span><h3>Open Runtime Code</h3><p>Firmware, servo control interfaces and runtime code — see how commands become real motion.</p></article>
+            <article class="wd-open-card wd-reveal"><span>04</span><h3>Open Training Projects</h3><p>Training projects and deployment pipelines for motion learning — explore the path from simulation to the real robot.</p></article>
+          </div>
+          <div class="wd-center-action"><a href="opensource.html" class="btn btn-primary btn-lg">Visit Open Source</a></div>
+        </div>
+      </section>
+
+      <!-- ===================== Colors ===================== -->
+      <section class="wd-section" id="colors">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">Colors</span>
+            <h2>Four colors, your choice</h2>
+            <p>Same hardware foundation, four color options — find the one that fits you.</p>
+          </div>
+          <div class="wd-colors">
+            <article class="wd-color-card wd-reveal"><img src="image/worldwide-duck/color-yellow.webp" alt="WorldwideDuck in Yellow" loading="lazy" /><h3>Yellow</h3></article>
+            <article class="wd-color-card wd-reveal"><img src="image/worldwide-duck/color-black.webp" alt="WorldwideDuck in Black" loading="lazy" /><h3>Black</h3></article>
+            <article class="wd-color-card wd-reveal"><img src="image/worldwide-duck/color-blue.webp" alt="WorldwideDuck in Blue" loading="lazy" /><h3>Blue</h3></article>
+            <article class="wd-color-card wd-reveal"><img src="image/worldwide-duck/color-white.webp" alt="WorldwideDuck in White" loading="lazy" /><h3>White</h3></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== In the Box ===================== -->
+      <section class="wd-section wd-section-soft" id="in-the-box">
+        <div class="container">
+          <div class="wd-section-head">
+            <span class="eyebrow">In the Box</span>
+            <h2>Everything you need to get moving</h2>
+          </div>
+          <div class="wd-grid wd-grid-4">
+            <article class="wd-box-card wd-reveal"><img src="image/worldwide-duck/charger.png" alt="8.4V 2A charger" loading="lazy" /><h3>8.4V 2A Charger</h3></article>
+            <article class="wd-box-card wd-reveal"><img src="image/worldwide-duck/card-reader.png" alt="Card reader" loading="lazy" /><h3>Card Reader</h3></article>
+            <article class="wd-box-card wd-reveal"><img src="image/worldwide-duck/accessory-pack.png" alt="Accessory pack" loading="lazy" /><h3>Accessory Pack</h3></article>
+            <article class="wd-box-card wd-reveal"><img src="image/worldwide-duck/eva-die.png" alt="EVA pad" loading="lazy" /><h3>EVA Pad</h3></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Specifications ===================== -->
+      <section class="wd-section" id="specs">
+        <div class="container wd-specs-wrap">
+          <div class="wd-section-head">
+            <span class="eyebrow">Specifications</span>
+            <h2>WorldwideDuck technical specifications</h2>
+          </div>
+          <div class="wd-spec-table" role="table" aria-label="WorldwideDuck specifications">
+            <div class="wd-spec-row" role="row"><span role="cell">Product Name</span><strong role="cell">WorldwideDuck Fully Open-Source Robot Duck</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Dimensions</span><strong role="cell">158.6 × 143.9 × 285.8 mm</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Weight</span><strong role="cell">815 g</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Main Material</span><strong role="cell">Hard aluminum alloy frame + modular 3D-printed shell</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Degrees of Freedom</span><strong role="cell">15 DOF</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Camera</span><strong role="cell">8 MP HD camera</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Main Controller</span><strong role="cell">Quad-core RK3566 Cortex-A55 + AT32 co-processor, heterogeneous dual-processor architecture</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Compute &amp; Storage</span><strong role="cell">1 TOPS NPU, 1 GB RAM + 32 GB microSD card</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Sensors</span><strong role="cell">Dual QMI8658 IMU, ToF200C ranging sensor</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Joint Servos</span><strong role="cell">HX-08LCM coreless magnetic-encoder bus servo, HTS-01A micro high-speed bus servo</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Battery &amp; Charging</span><strong role="cell">7.4 V 2200 mAh 10C high-rate LiPo battery, 8.4 V 2 A charger included</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Software</span><strong role="cell">PC web visual control, Android / iOS app, WorldwideRL training tool</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Communication</span><strong role="cell">Wi-Fi</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Control</span><strong role="cell">Mobile app, PC web control</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Package Size &amp; Weight</span><strong role="cell">283 × 205 × 165 mm, approx. 1.2 kg</strong></div>
+            <div class="wd-spec-row" role="row"><span role="cell">Manufacturer</span><strong role="cell">WWNT Robotics</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section class="wd-section wd-section-soft" id="faq">
+        <div class="container wd-specs-wrap">
+          <div class="wd-section-head">
+            <span class="eyebrow">Pre-Order FAQ</span>
+            <h2>Good to know</h2>
+          </div>
+          <div class="wd-faq">
+            <details open><summary>Is WorldwideDuck fully assembled?</summary><p>Yes. WorldwideDuck is delivered as a complete, ready-to-run robot with basic motions pre-loaded. No building is required.</p></details>
+            <details><summary>Is it really fully open source?</summary><p>Yes. PCB schematics, hardware structure, runtime code and training projects are open, including the PPO + MuJoCo reinforcement-learning stack.</p></details>
+            <details><summary>What is the price?</summary><p>The Ex-Works price is <strong>$699 USD</strong>. Shipping, duties and taxes are not included.</p></details>
+            <details><summary>What colors are available?</summary><p>Yellow, Black, Blue and White — all on the same hardware foundation.</p></details>
+            <details><summary>What is included in the box?</summary><p>WorldwideDuck robot, 8.4V 2A charger, card reader, accessory pack and EVA pad.</p></details>
+            <details><summary>Can I use it for reinforcement-learning research?</summary><p>Yes. The open WorldwideRL tool, PPO + MuJoCo training projects and browser simulator support the full simulation-to-real workflow.</p></details>
+            <details><summary>What is the current pre-order lead time?</summary><p>Contact our team for the current pre-order production and delivery schedule. We will confirm availability and logistics before your order is finalized.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Final CTA ===================== -->
+      <section class="wd-final-cta" id="pre-order">
+        <div class="container wd-final-inner">
+          <div>
+            <span class="eyebrow">Pre-Order</span>
+            <h2>Bring WorldwideDuck into your lab</h2>
+            <p>Fully assembled. Fully open source. Ready out of the box — leave the building to us and focus on algorithms and ideas.</p>
+          </div>
+          <div class="wd-final-offer">
+            <span>Ex-Works Price</span>
+            <strong>$699<small>USD</small></strong>
+            <a href="inquiry.html?product=WorldwideDuck" class="btn btn-primary btn-lg">Pre-Order Now</a>
+            <a href="contact.html" class="wd-contact-link">Contact Sales</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15" /></svg>
+    </button>
+
+    <script src="js/include.js?v=20261217"></script>
+    <script src="js/mobile.js?v=20261217"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        document.body.classList.add("wd-motion-ready");
+        const items = document.querySelectorAll(".wd-reveal");
+        if (!("IntersectionObserver" in window)) {
+          items.forEach((el) => el.classList.add("is-visible"));
+          return;
+        }
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        items.forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>

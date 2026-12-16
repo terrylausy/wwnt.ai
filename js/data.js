@@ -20,6 +20,7 @@
 const CATEGORIES = {
   "dexterous-hand": "Dexterous Hands",
   "humanoid-robot": "Humanoid Robots",
+  "bipedal-robot": "Bipedal Robots",
   "robot-arm": "Robotic Arms",
   "joint-module": "Joint Modules",
   "accessory": "Accessories",
@@ -83,6 +84,45 @@ const PRODUCTS = [
     contact: { email: "Support@wwntAI.com", phone: "+1-662-681-4342", whatsapp: "+86-189-2582-6701" },
     inStock: true,
     featured: true,
+  },
+  // ============================================================
+  // 〇、万物拟态 (WWNT) — WorldwideDuck 全开源双足机器人
+  // ============================================================
+  {
+    id: "wwnt-worldwide-duck",
+    name: "WorldwideDuck",
+    category: "bipedal-robot",
+    brand: "WWNT",
+    price: 699,
+    currency: "USD",
+    priceNote: "Ex-Works",
+    badge: "Fully Open Source",
+    badgeType: "badge-new",
+    tagline: "15-DOF Open-Source Bipedal Robot | RK3566 | Reinforcement Learning | Ready to Run",
+    description: "A fully open-source bipedal robot duck built by WWNT Robotics on reinforcement learning. With a 15-DOF body, RK3566 main controller and coreless magnetic-encoder bus servos, it fuses dynamic balancing, machine vision and multimodal perception. The PPO + MuJoCo training stack is fully open source, taking you from simulation to the real robot. Delivered fully assembled and ready to run, with basic motions pre-loaded.",
+    images: [
+      "image/worldwide-duck/hero.webp",
+      "image/worldwide-duck/assembled.jpg",
+      "image/worldwide-duck/color-lineup.webp",
+    ],
+    specs: [
+      { label: "Dimensions", value: "158.6 × 143.9 × 285.8 mm" },
+      { label: "Weight", value: "815 g" },
+      { label: "Degrees of Freedom", value: "15 DOF" },
+      { label: "Main Controller", value: "Quad-core RK3566 Cortex-A55 + AT32 co-processor" },
+      { label: "Compute & Storage", value: "1 TOPS NPU, 1 GB RAM + 32 GB microSD card" },
+      { label: "Camera", value: "8 MP HD camera" },
+      { label: "Sensors", value: "Dual QMI8658 IMU, ToF200C ranging sensor" },
+      { label: "Joint Servos", value: "HX-08LCM coreless magnetic-encoder bus servo, HTS-01A micro high-speed bus servo" },
+      { label: "Battery", value: "7.4 V 2200 mAh 10C high-rate LiPo; 8.4 V 2 A charger included" },
+      { label: "Communication", value: "Wi-Fi" },
+      { label: "Control", value: "Android / iOS app, PC web control" },
+      { label: "Software", value: "WorldwideRL training tool, PPO + MuJoCo open-source training stack" },
+      { label: "Main Material", value: "Hard aluminum alloy frame + modular 3D-printed shell" },
+    ],
+    url: "worldwide-duck.html",
+    inStock: false,
+    featured: false,
   },
   {
     id: "wwnt-microduck-parts",
