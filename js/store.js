@@ -3,7 +3,7 @@ function productCardHtml(product) {
     ? `<span class="stock in-stock">10–20 Days Production</span>`
     : `<span class="stock out-of-stock">${product.leadTime ? `Pre-Order · ${product.leadTime}` : "Pre-Order"}</span>`;
   const badge = product.badge
-    ? `<span class="product-badge">${product.badge}</span>`
+    ? `<span class="product-badge ${product.badgeType || ''}">${product.badge}</span>`
     : "";
 
   return `

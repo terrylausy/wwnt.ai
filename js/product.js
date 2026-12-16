@@ -179,10 +179,31 @@ function renderProductPage() {
   if (brandLabel) brandLabel.textContent = BRANDS[product.brand] || product.brand;
 
   if (stockBadge) {
-    stockBadge.textContent = product.inStock
-      ? "10–20 Days Production"
-      : (product.leadTime ? `Pre-Order · ${product.leadTime} Lead Time` : "Pre-Order");
-    stockBadge.className = `pill ${product.inStock ? "pill-success" : "pill-warn"}`;
+    if (product.endOfLife) {
+      stockBadge.textContent = "END OF LIFE";
+      stockBadge.className = "pill pill-eol";
+    } else {
+      stockBadge.textContent = product.inStock
+        ? "10–20 Days Production"
+        : (product.leadTime ? `Pre-Order · ${product.leadTime} Lead Time` : "Pre-Order");
+      stockBadge.className = `pill ${product.inStock ? "pill-success" : "pill-warn"}`;
+    }
+  }
+
+  // END OF LIFE: inject a prominent alert banner at the top of the product info head
+  const infoHead = document.querySelector(".product-info-head");
+  if (infoHead) {
+    const existingEol = document.getElementById("product-eol-banner");
+    if (existingEol) existingEol.remove();
+    if (product.endOfLife) {
+      const eolBanner = document.createElement("div");
+      eolBanner.id = "product-eol-banner";
+      eolBanner.className = "product-eol-banner";
+      eolBanner.innerHTML =
+        '<span class="eol-tag">END OF LIFE</span>' +
+        `<span>${product.eolNote || "This product has been discontinued and is no longer available for new orders. Please contact us for alternatives."}</span>`;
+      infoHead.insertBefore(eolBanner, infoHead.firstChild);
+    }
   }
 
   if (specs) {

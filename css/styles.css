@@ -3920,6 +3920,49 @@ a.contact-item:hover {
   background: linear-gradient(135deg, #10b981, #059669);
 }
 
+/* ===== End of Life (EOL) label ===== */
+.product-badge.badge-eol {
+  background: linear-gradient(135deg, #374151, #1f2937);
+  color: #fff;
+  letter-spacing: 0.05em;
+}
+
+.pill-eol {
+  background: rgba(127, 29, 29, 0.12);
+  color: #b91c1c;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.product-eol-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(185, 28, 28, 0.35);
+  border-left: 4px solid #b91c1c;
+  border-radius: 10px;
+  background: rgba(185, 28, 28, 0.06);
+  color: #7f1d1d;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.product-eol-banner .eol-tag {
+  display: inline-block;
+  flex: 0 0 auto;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #991b1b, #7f1d1d);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
 @keyframes badge-pulse {
   0%, 100% { transform: scale(1); }
   50%      { transform: scale(1.08); }
