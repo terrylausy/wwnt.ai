@@ -8,6 +8,37 @@ body {
   overflow-x: hidden;
 }
 
+/* Keep every media element inside its grid / card boundary */
+.wd-hero-grid > *,
+.wd-split > *,
+.wd-grid > *,
+.wd-overview-panel > *,
+.wd-software-card > * {
+  min-width: 0;
+}
+
+.wd-hero img,
+.wd-section img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+}
+
+.wd-card-media,
+.wd-design-card,
+.wd-color-card,
+.wd-box-card,
+.wd-software-card,
+.wd-overview-panel,
+.wd-assembled-visual,
+.wd-hero-visual,
+.wd-video-card,
+.wd-video-frame {
+  min-width: 0;
+  overflow: hidden;
+}
+
 .wd-hero {
   position: relative;
   padding: 4.5rem 0 4rem;
