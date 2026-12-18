@@ -37,7 +37,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Georgia:ital@0;1&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261217" />
+    <link rel="stylesheet" href="css/styles.css?v=20261219" />
     <link rel="stylesheet" href="css/mobile.css?v=20261107" />
   </head>
   <body data-page="home">
@@ -45,190 +45,38 @@
 
     <main>
       <!-- ===================== Full-screen Hero Carousel ===================== -->
-      <section class="hero-banner" id="hero-banner">
-        <!-- Slides -->
+      <section class="hero-banner" id="hero-banner" data-interval="3000">
         <div class="hero-slides" id="hero-slides">
-          <div
-            class="hero-slide active"
-            style="background-image: url('https://lizhicdn.search.qq.com/cdn/ybimages/9005/9005_c13b0e805384c2f8c2f26c572e71580b/02b3eb7dec9c6c256c590de533d3e6cd.jpg')"
-          >
-            <div class="hero-overlay"></div>
+          <div class="hero-slide active">
+            <img src="image/home-microduck.webp" alt="MicroDuck open-source bipedal robots in customizable colors" />
+          </div>
+          <div class="hero-slide">
+            <img src="image/home-worldwide-duck.webp" alt="WorldwideDuck fully open-source bipedal robots in four colors" />
           </div>
 
-          <div
-            class="hero-slide"
-            style="background-image: url('https://thumbnail.wxqcloud.qq.com.cn/v2/thumb/retype_exclude_gif/ext/auto/q/95/crop/xy/ai/w/540/h/380/resize/w/540/h/380/t/0?appid=201023&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_png%2FaWpUSOEFicFR78wJmeickkb0bqepE8eghpGiaWCVCG0PHGq0CPvRE8IpNMtTyicRd2pwGxpkbqnQ7icqd8kBDbxmH7Q%2F640%3Fwx_fmt%3Dpng')"
-          >
-            <div class="hero-overlay"></div>
-          </div>
+          <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous product banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button class="carousel-btn next" id="carousel-next" aria-label="Next product banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 6 15 12 9 18" />
+            </svg>
+          </button>
 
-          <div
-            class="hero-slide"
-            style="background-image: url('https://thumbnail.wxqcloud.qq.com.cn/v2/thumb/retype_exclude_gif/ext/auto/q/95/crop/xy/ai/w/540/h/304/resize/w/540/h/304/t/0?appid=201023&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FMIgO9EvXauhWmQb36j9YJMDckuKZHvKepsSfw98VLSunzJpBjrOUjPyGpnib7skbPYXcEu6X3QSuxGibFM3ESftuBtNmqiceibbC9bwUzJb2r3M%2F640%3Fwx_fmt%3Djpeg')"
-          >
-            <div class="hero-overlay"></div>
-          </div>
-
-          <div
-            class="hero-slide"
-            style="background-image: url('https://thumbnail01.wxqcloud.qq.com.cn/v2/thumb/retype_exclude_gif/ext/auto/q/95/crop/xy/ai/w/540/h/362/resize/w/540/h/362/t/0?appid=201023&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FsfOOkViaHVBcS7sRpic627YWJeWhFzq4LC1Ovf3r9Dw21s9xsAOqYMWbrckmZRknq42NNV9GibBezOfmZ0WKqheNQ%2F640%3Fwx_fmt%3Djpeg')"
-          >
-            <div class="hero-overlay"></div>
-          </div>
-
-          <div
-            class="hero-slide"
-            style="background-image: url('https://thumbnail.wxqcloud.qq.com.cn/v2/thumb/retype_exclude_gif/ext/auto/q/95/crop/xy/ai/w/540/h/414/resize/w/540/h/414/t/0?appid=201023&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_png%2Fol909bx6u2gYfMEYhZzos2O35lgibhBcQaqUtEOt0cOxXBLkJqxq1nY5nibbsqGJyqP8kicQ3rZp14zTQOod2tPicA%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg')"
-          >
-            <div class="hero-overlay"></div>
-          </div>
-
-          <div
-            class="hero-slide"
-            style="background-image: url('https://lizhicdn.search.qq.com/cdn/ybimages/9005/9005_5545888316ee1d561092b191fdea6a09/e13880194150e70abdaeaaf8dee56714.jpg')"
-          >
-            <div class="hero-overlay"></div>
+          <div class="hero-slide-dots" id="hero-dots">
+            <button class="dot active" data-index="0" aria-label="Show MicroDuck"></button>
+            <button class="dot" data-index="1" aria-label="Show WorldwideDuck"></button>
           </div>
         </div>
 
-        <!-- Particle decoration -->
-        <div class="hero-particles" id="hero-particles">
-          <span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span>
-        </div>
-
-        <!-- Cursor glow -->
-        <div class="hero-cursor-glow" id="cursor-glow"></div>
-
-        <!-- Left arrow -->
-        <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="15 18 9 12 15 6" />
-          </svg>
-        </button>
-
-        <!-- Right arrow -->
-        <button class="carousel-btn next" id="carousel-next" aria-label="Next">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 6 15 12 9 18" />
-          </svg>
-        </button>
-
-        <!-- Carousel content -->
-        <div class="hero-content" id="hero-content">
-          <span class="slide-eyebrow">Dexterous Hand</span>
-          <h1>Redefining Human-<br /><span class="text-gradient">Machine Touch</span></h1>
-          <span class="artistic-subtitle">Bringing humanoid robots from the lab to real-world scenarios</span>
-          <p>
-            A curated selection of the world's top bionic hands, collaborative arms, sensing kits, and full-body platforms.
-            Transparent pricing, open-source driven, engineering-grade delivery built for research, rehab, and premium showcases.
-          </p>
-          <div class="slide-tech-badges">
-            <span class="tech-badge">DOF <span class="badge-value">22</span></span>
-            <span class="tech-badge">Tactile Feedback</span>
-            <span class="tech-badge">ROS 2 Native</span>
-          </div>
-          <div class="hero-actions">
-            <a href="store.html" class="btn btn-primary btn-lg">Browse Store</a>
-            <a href="store.html?category=dexterous-hand" class="btn btn-ghost btn-lg">Trending: Bionic Hands</a>
-          </div>
-          <div class="hero-stats">
-            <div><strong data-count="12">0</strong><span>Core SKUs</span></div>
-            <div><strong data-count="48">0</strong><span>Hour Fast Shipping</span></div>
-            <div><strong>ROS 2</strong><span>Native Support</span></div>
+        <div class="hero-company-intro">
+          <div class="container">
+            <span class="hero-company-eyebrow">WWNT Robotics · Embodied Intelligence + AI Education</span>
+            <p>Founded in 2021, WWNT Robotics focuses on the embodied intelligence + AI education track, serving vocational and applied undergraduate institutions nationwide. Built on four product lines — Embodied AI Robots, Robotic Arms &amp; Dexterous Hands, Training Platforms, and Dev Boards — paired with the Yanshu AI software system, we connect technology deployment, industrial practice, and talent development in both directions.</p>
           </div>
         </div>
-
-        <!-- Bottom dots -->
-        <div class="hero-slide-dots" id="hero-dots">
-          <button class="dot active" data-index="0" aria-label="Slide 1"></button>
-          <button class="dot" data-index="1" aria-label="Slide 2"></button>
-          <button class="dot" data-index="2" aria-label="Slide 3"></button>
-          <button class="dot" data-index="3" aria-label="Slide 4"></button>
-          <button class="dot" data-index="4" aria-label="Slide 5"></button>
-          <button class="dot" data-index="5" aria-label="Slide 6"></button>
-        </div>
-
-        <!-- Scroll hint -->
-        <div class="hero-scroll-hint" id="scroll-hint">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="6" y="2" width="12" height="20" rx="6" />
-            <line x1="12" y1="6" x2="12" y2="12" />
-          </svg>
-        </div>
-
-        <!-- Carousel frame data -->
-        <script type="application/json" id="slide-data">
-          [
-            {
-              "eyebrow": "Dexterous Hand",
-              "title": "Redefining Human-<br><span class='text-gradient'>Machine Touch</span>",
-              "artistic": "Bringing humanoid robots from the lab to real-world scenarios",
-              "desc": "A curated selection of the world's top bionic hands, collaborative arms, sensing kits, and full-body platforms. Transparent pricing, open-source driven, engineering-grade delivery built for research, rehab, and premium showcases.",
-              "badges": [
-                { "label": "DOF", "value": "22" },
-                { "label": "Tactile Feedback" },
-                { "label": "ROS 2 Native" }
-              ]
-            },
-            {
-              "eyebrow": "Bionic Arm",
-              "title": "Precision <span class='text-gradient'>Engineered</span><br>for Collaboration",
-              "artistic": "Bionic collaborative arm  redefining human-robot coexistence",
-              "desc": "Pneumatic-muscle actuation, 17 degrees of freedom, precisely replicating human-arm kinematics. Plug-and-play, compatible with mainstream collaborative platforms and research frameworks.",
-              "badges": [
-                { "label": "DOF", "value": "17" },
-                { "label": "Pneumatic Drive" },
-                { "label": "Plug & Play" }
-              ]
-            },
-            {
-              "eyebrow": "Humanoid Platform",
-              "title": "The Future of <span class='text-gradient'>Embodied AI</span>",
-              "artistic": "Full-size humanoid robot entering the embodied-intelligence era",
-              "desc": "36+ full-body DOF, integrating bipedal walking, bimanual collaboration, and a head vision system. Open-source control stack to accelerate your embodied-AI research.",
-              "badges": [
-                { "label": "DOF", "value": "36+" },
-                { "label": "Bipedal Walking" },
-                { "label": "Visual Perception" }
-              ]
-            },
-            {
-              "eyebrow": "Soft Robotics",
-              "title": "Adaptive Grasping,<br><span class='text-gradient'>Reinvented</span>",
-              "artistic": "Ultra-soft bionic hand  embracing complex grasps with soft tech",
-              "desc": "Soft pneumatic structure that adaptively wraps objects without complex sensing. Ideal for food, medical, and light-assembly applications.",
-              "badges": [
-                { "label": "Fingers", "value": "5" },
-                { "label": "Soft Pneumatic" },
-                { "label": "Adaptive Grasp" }
-              ]
-            },
-            {
-              "eyebrow": "Wheeled Humanoid",
-              "title": "Mobility Meets <span class='text-gradient'>Dexterity</span>",
-              "artistic": "Wheeled humanoid service robot  efficient mobility  bimanual operation",
-              "desc": "Wheeled base + bionic dual arms + head sensing, purpose-built for service scenarios. Rapid deployment, supports secondary development.",
-              "badges": [
-                { "label": "Speed", "value": "1.5m/s" },
-                { "label": "Bimanual Collab" },
-                { "label": "Service Scenarios" }
-              ]
-            },
-            {
-              "eyebrow": "Tactile System",
-              "title": "Sensing the Unseen,<br>Moving the <span class='text-gradient'>Future</span>",
-              "artistic": "Multi-axis tactile sensing system  giving robots a real sense of touch",
-              "desc": "High-resolution tactile array + force-feedback controller, millisecond response. Letting robots 'feel' every contact.",
-              "badges": [
-                { "label": "Resolution", "value": "0.1N" },
-                { "label": "Tactile Array" },
-                { "label": "Force Feedback" }
-              ]
-            }
-          ]
-        </script>
       </section>
       <div></div>
             <section class="section trust-strip">
@@ -562,7 +410,7 @@
     <script src="js/data.js?v=20261217"></script>
 
     <!-- ============ Carousel JS ============ -->
-    <script src="js/hero-carousel.js?v=20260922"></script>
+    <script src="js/hero-carousel.js?v=20261219"></script>
 
     <!-- ============ Homepage product rendering + effects JS ============ -->
     <script src="js/homepage.js?v=20261217"></script>

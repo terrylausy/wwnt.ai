@@ -13,14 +13,15 @@
   var contentEl = document.getElementById("hero-content");
   var banner = document.getElementById("hero-banner");
   var cursorGlow = document.getElementById("cursor-glow");
-  var slideData = JSON.parse(
-    document.getElementById("slide-data").textContent
-  );
+  var slideDataEl = document.getElementById("slide-data");
+  var slideData = slideDataEl ? JSON.parse(slideDataEl.textContent) : [];
 
   // ===== State =====
   var current = 0;
   var timer = null;
-  var INTERVAL = 6000;
+  var INTERVAL = banner && banner.dataset.interval
+    ? parseInt(banner.dataset.interval, 10)
+    : 6000;
   var touchStartX = 0;
   var isTransitioning = false;
 
@@ -48,6 +49,7 @@
   // ===== Update copy =====
   function updateContent(i) {
     var d = slideData[i];
+    if (!contentEl || !d) return;
     contentEl.querySelector(".slide-eyebrow").textContent = d.eyebrow;
     contentEl.querySelector("h1").innerHTML = d.title;
     contentEl.querySelector(".artistic-subtitle").textContent = d.artistic;

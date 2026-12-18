@@ -640,6 +640,120 @@ main {
   height: 26px;
 }
 
+/* Homepage product banner carousel — full artwork, no cropping */
+body[data-page="home"] .hero-banner {
+  min-height: 0;
+  height: auto;
+  background: #f7f9f4;
+}
+
+body[data-page="home"] .hero-slides {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  aspect-ratio: 2368 / 1088;
+}
+
+body[data-page="home"] .hero-slide {
+  transition: opacity 0.8s ease-in-out;
+}
+
+body[data-page="home"] .hero-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+body[data-page="home"] .carousel-btn {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(31, 41, 55, 0.12);
+  color: #1f2937;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.12);
+}
+
+body[data-page="home"] .carousel-btn:hover {
+  background: #fff;
+  border-color: rgba(93, 160, 0, 0.45);
+  color: var(--blue-700, #3f6f00);
+}
+
+body[data-page="home"] .hero-slide-dots {
+  bottom: 0.9rem;
+}
+
+body[data-page="home"] .hero-slide-dots .dot {
+  border-color: rgba(31, 41, 55, 0.25);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+body[data-page="home"] .hero-slide-dots .dot.active {
+  background: #5da000;
+  border-color: #5da000;
+  box-shadow: 0 0 0 4px rgba(93, 160, 0, 0.15);
+}
+
+body[data-page="home"] .hero-slide-dots .dot:hover {
+  border-color: #5da000;
+}
+
+.hero-company-intro {
+  padding: 1.5rem 0 2rem;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.hero-company-intro .container {
+  max-width: 1100px;
+  text-align: center;
+}
+
+.hero-company-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  color: var(--blue-700, #3f6f00);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-company-intro p {
+  margin: 0;
+  color: var(--gray-600, #4b5563);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 720px) {
+  body[data-page="home"] .carousel-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  body[data-page="home"] .carousel-btn.prev {
+    left: 0.6rem;
+  }
+
+  body[data-page="home"] .carousel-btn.next {
+    right: 0.6rem;
+  }
+
+  body[data-page="home"] .hero-slide-dots {
+    bottom: 0.45rem;
+  }
+
+  .hero-company-intro {
+    padding: 1.1rem 0 1.4rem;
+  }
+
+  .hero-company-intro p {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    text-align: left;
+  }
+}
+
 @keyframes bounce {
   0%, 100% { transform: translateY(0); }
   50%      { transform: translateY(8px); }
