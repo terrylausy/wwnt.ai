@@ -31,7 +31,8 @@
     />
     <link rel="stylesheet" href="css/styles.css?v=20261217" />
     <link rel="stylesheet" href="css/mobile.css?v=20261217" />
-    <link rel="stylesheet" href="css/worldwide-duck.css?v=20261219" />
+    <link rel="stylesheet" href="css/worldwide-duck.css?v=20261219b" />
+    <script async src="https://js.stripe.com/v3/pricing-table.js"></script>
 
     <script type="application/ld+json">
       {
@@ -90,7 +91,7 @@
               <span class="wd-price-tag">Fully Assembled</span>
             </div>
             <div class="wd-hero-actions">
-              <a href="https://buy.stripe.com/aFa28r8jJaUPfX599idby0j?client_reference_id=WORLDWIDEDUCK_HERO&amp;utm_source=wwnt_website&amp;utm_medium=payment_link&amp;utm_campaign=worldwideduck&amp;utm_content=hero" class="btn btn-primary btn-lg">Pre-Order Now</a>
+              <a href="#stripe-pricing" class="btn btn-primary btn-lg">Order NOW</a>
               <a href="#motions" class="btn btn-outline btn-lg">Watch It Move</a>
             </div>
             <p class="wd-hero-note">Complete robot · Basic motions pre-loaded · Four colors available · Secure checkout by Stripe</p>
@@ -409,20 +410,21 @@
         </div>
       </section>
 
-      <!-- ===================== Final CTA ===================== -->
-      <section class="wd-final-cta" id="pre-order">
-        <div class="container wd-final-inner">
-          <div>
-            <span class="eyebrow">Pre-Order</span>
+      <!-- ===================== Stripe Pricing Table ===================== -->
+      <section class="wd-final-cta wd-payment-section" id="pre-order">
+        <div class="container">
+          <div class="wd-payment-head">
+            <span class="eyebrow">Secure Pre-Order</span>
             <h2>Bring WorldwideDuck into your lab</h2>
-            <p>Fully assembled. Fully open source. Ready out of the box — leave the building to us and focus on algorithms and ideas.</p>
+            <p>Fully assembled. Fully open source. Ready out of the box — choose your option and complete your pre-order securely with Stripe.</p>
+            <a href="contact.html" class="wd-contact-link wd-contact-link-light">Contact Sales</a>
           </div>
-          <div class="wd-final-offer">
-            <span>Ex-Works Price</span>
-            <strong>$699<small>USD</small></strong>
-            <a href="https://buy.stripe.com/aFa28r8jJaUPfX599idby0j?client_reference_id=WORLDWIDEDUCK_FINAL_CTA&amp;utm_source=wwnt_website&amp;utm_medium=payment_link&amp;utm_campaign=worldwideduck&amp;utm_content=final_cta" class="btn btn-primary btn-lg">Pre-Order Now</a>
-            <p class="wd-secure-note">Secure payment powered by Stripe · Link supported</p>
-            <a href="contact.html" class="wd-contact-link">Contact Sales</a>
+          <div class="wd-stripe-pricing" id="stripe-pricing">
+            <stripe-pricing-table
+              pricing-table-id="prctbl_1UoA1ZHqCeKug1DMrki6jVG3"
+              publishable-key="pk_live_51QYQXzHqCeKug1DMABoNyGmuexbyGTy8snPIiEkEGZs640M7AKgSLaViO076CCCQdL3yFxXN2UndRj725rp3hj6s00ErOnH8YJ">
+            </stripe-pricing-table>
+            <p class="wd-payment-fallback">If the payment form does not appear, <a href="https://buy.stripe.com/aFa28r8jJaUPfX599idby0j">open secure Stripe checkout directly</a>.</p>
           </div>
         </div>
       </section>

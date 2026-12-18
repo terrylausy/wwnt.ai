@@ -819,6 +819,53 @@ body {
   text-decoration: none;
 }
 
+.wd-payment-head {
+  max-width: 780px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.wd-payment-head p {
+  margin: 0 auto;
+}
+
+.wd-contact-link-light {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #dcfce7;
+}
+
+.wd-contact-link-light:hover {
+  color: #fff;
+}
+
+.wd-stripe-pricing {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1rem;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+stripe-pricing-table {
+  display: block;
+  width: 100%;
+}
+
+.wd-stripe-pricing .wd-payment-fallback {
+  margin: 0.75rem 0 0;
+  color: var(--gray-500, #6b7280);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.wd-payment-fallback a {
+  color: var(--blue-700, #3f6f00);
+  font-weight: 700;
+}
+
 /* Reveal animation — content stays visible when JS is unavailable */
 .wd-motion-ready .wd-reveal {
   opacity: 0;
