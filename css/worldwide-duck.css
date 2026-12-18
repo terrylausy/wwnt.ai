@@ -804,6 +804,13 @@ body {
   width: 100%;
 }
 
+.wd-secure-note {
+  margin: 0.7rem 0 0;
+  color: var(--gray-500, #6b7280);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
 .wd-contact-link {
   margin-top: 0.85rem;
   color: var(--blue-700, #3f6f00);
