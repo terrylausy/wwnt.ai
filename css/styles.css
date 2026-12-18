@@ -641,9 +641,13 @@ main {
 }
 
 /* Homepage product banner carousel — full artwork, no cropping */
-body[data-page="home"] .hero-banner {
+html body[data-page="home"] .hero-banner {
   min-height: 0;
   height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
   background: #f7f9f4;
 }
 
